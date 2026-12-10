@@ -1,0 +1,16 @@
+# Raw downloads: re-create them from data/SOURCES.md instead of committing them.
+data/raw/
+data/cache/
+*.parquet
+*.duckdb
+
+# Local environments and secrets
+.env
+.venv/
+__pycache__/
+node_modules/
+
+# Working notes, kept local.
+HANDOFF.md
+BRIEF.md
+CLAUDE.md
