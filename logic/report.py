@@ -22,7 +22,14 @@ def read_sales(path):
 def monthly_totals(sales):
     """Return a dict of month ('2026-01') -> total amount, in month order."""
     totals = {}
+    seen = set()
     for sale in sales:
+        # Skip duplicate rows so they are not counted twice.
+        key = (sale["shop_id"], sale["date"])
+        if key in seen:
+            continue
+        seen.add(key)
+
         month = sale["date"][:7]
         totals[month] = totals.get(month, Decimal("0")) + Decimal(sale["amount"])
     return dict(sorted(totals.items()))
