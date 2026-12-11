@@ -18,8 +18,8 @@ Only that quote is real. Discord has nothing to do with this project.
 
 - [x] Report script, generated data and a test for the totals
 - [x] Changes reach `master` only through pull requests
-- [ ] Tests run on every pull request and block failing changes
-- [ ] A merge conflict, resolved and written up
+- [x] Tests run on every pull request and block failing changes
+- [x] A merge conflict, [resolved and written up](docs/merge-conflict.md)
 - [ ] A bad merged change, undone with `git revert`
 - [ ] Team workflow guide and before/after case study
 
@@ -40,12 +40,12 @@ The report prints:
 
 ```
 Monthly sales totals (generated data)
-2026-01      2,528.38
-2026-02      2,582.29
-2026-03      2,478.78
-2026-04      2,965.72
-2026-05      3,098.59
-2026-06      3,003.54
+2026-01:         2,528.38
+2026-02:         2,582.29
+2026-03:         2,478.78
+2026-04:         2,965.72
+2026-05:         3,098.59
+2026-06:         3,003.54
 ```
 
 To re-create the data, run `python logic/generator.py`. The same seed and settings give the same rows.
@@ -57,6 +57,9 @@ To re-create the data, run `python logic/generator.py`. The same seed and settin
 | `logic/generator.py` | Makes the fake sales |
 | `logic/report.py` | Adds up sales per month |
 | `tests/test_report.py` | Checks the totals against an example worked out by hand |
+| `.github/workflows/tests.yml` | Runs the tests on every pull request |
+| `CONTRIBUTING.md` | Rules for changing `master` |
+| `docs/merge-conflict.md` | How a merge conflict was resolved, step by step |
 | `data/sales.csv` | 400 generated sales |
 | `data/SOURCES.md` | How the data is made and every assumption behind it |
 
