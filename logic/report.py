@@ -32,7 +32,7 @@ def format_report(totals):
     """Return the report as text, one line per month."""
     lines = ["Monthly sales totals (generated data)"]
     for month, total in totals.items():
-        lines.append(f"{month}  {total:>12,.2f}")
+        lines.append(f"{month}:  {total:>12,.2f}")
     return "\n".join(lines)
 
 
