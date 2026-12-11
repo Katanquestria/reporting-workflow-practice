@@ -17,7 +17,7 @@ Only that quote is real. Discord has nothing to do with this project.
 ## Status
 
 - [x] Report script, generated data and a test for the totals
-- [ ] Changes reach `master` only through pull requests
+- [x] Changes reach `master` only through pull requests
 - [ ] Tests run on every pull request and block failing changes
 - [ ] A merge conflict, resolved and written up
 - [ ] A bad merged change, undone with `git revert`
