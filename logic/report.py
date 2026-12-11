@@ -24,7 +24,7 @@ def monthly_totals(sales):
     totals = {}
     for sale in sales:
         month = sale["date"][:7]
-        totals[month] = totals.get(month, Decimal("0")) + Decimal(sale["amount"])
+        totals[month] = Decimal(sale["amount"])
     return dict(sorted(totals.items()))
 
 
